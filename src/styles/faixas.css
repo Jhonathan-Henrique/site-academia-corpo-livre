@@ -1,0 +1,44 @@
+/* Corpo Livre: o contraste da marca. Preto e o limão da logo se alternam em faixas inteiras (o manifesto e o
+   rodapé), o cartão do plano é limão e os números grandes acendem em limão.
+   Uma faixa é só um bloco que troca os papéis de cor (fundo, tinta, apoio, fio, acento): o resto do CSS segue igual.
+   A peça 3D continua a mesma borracha preta; sobre o limão ela se destaca sozinha. */
+.faixa-limao, .manifesto, .rodape {
+  --fundo: var(--limao);
+  --cartao: color-mix(in srgb, var(--limao) 88%, #000);
+  --tinta: #0a0a0a;
+  --apoio: rgb(10 10 10 / 0.68);
+  --fio: rgb(10 10 10 / 0.22);
+  --acento: #0a0a0a;          /* o foco do teclado e os botões cheios ficam pretos sobre o limão */
+  --sobre-acento: var(--limao);
+  background: var(--fundo);
+  color: var(--tinta);
+}
+
+/* o manifesto ganha respiro embaixo para fechar a faixa */
+.manifesto { padding-bottom: calc(150 * var(--su)); }
+@media (max-width: 760px) { .manifesto { padding-bottom: 72px; } }
+/* as palavras ainda apagadas: preto fraco sobre o limão, não o cinza do fundo preto */
+.js .manifesto__texto .palavra { opacity: 0.22; }
+.js .manifesto__texto .palavra.is-acesa { opacity: 1; }
+
+/* o rodapé: a linha do topo some (a troca de cor já separa) */
+.rodape { border-top: 0; }
+
+/* o plano em limão, com o botão preto; no hover e no foco o botão enche de branco */
+.plano--destaque { --destaque: var(--limao); --sobre-destaque: #0a0a0a; }
+.plano--destaque .botao--cheio::before { background: var(--tinta); }
+@media (hover: hover) {
+  html:not(.is-scrolling) .plano--destaque .botao--cheio:hover { color: #0a0a0a; }
+}
+.plano--destaque .botao--cheio:focus-visible { color: #0a0a0a; }
+.plano--destaque :focus-visible { outline-color: #0a0a0a; }
+
+/* os números grandes em limão */
+.mod__nums { color: var(--limao); }
+.estrutura__numeros dt { color: var(--limao); }
+
+/* as fotos da academia em cores (a demo mostrava em preto e branco) */
+.foto img { filter: none; }
+@media (hover: hover) {
+  html:not(.is-scrolling) .foto:hover img { filter: brightness(1.06); }
+}

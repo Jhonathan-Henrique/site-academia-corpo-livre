@@ -1,0 +1,16 @@
+# dependências e build
+node_modules/
+dist/
+
+# Vercel (o .env.local guarda um token da conta: nunca suba)
+.vercel/
+.env*
+
+# material de trabalho que não faz parte do site
+fotos-academia/
+arquivos/
+versoes/
+CLAUDE.md
+AGENTS.md
+PROMPT.md
+COMECE-AQUI.md

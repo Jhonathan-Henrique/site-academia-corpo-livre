@@ -1,0 +1,9 @@
+node_modules
+dist
+arquivos
+fotos-academia
+*.md
+.env*
+.vercel
+versoes
+docs

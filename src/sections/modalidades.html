@@ -1,0 +1,71 @@
+<section class="mod" id="modalidades" data-cena aria-labelledby="mod-titulo">
+  <div class="mod__palco" data-palco>
+    <div class="mod__quadro" data-passo-atual="0">
+      <h2 class="rotulo mod__rotulo" id="mod-titulo">Musculação</h2>
+
+      <div class="mod__faixa" aria-hidden="true">
+        <div class="mod__nums">
+          <span class="mod__giga is-ativo"><span>01</span></span>
+          <span class="mod__giga"><span>02</span></span>
+          <span class="mod__giga"><span>03</span></span>
+        </div>
+        <div class="mod__nomes">
+          <span class="mod__giga is-ativo"><span>Força</span></span>
+          <span class="mod__giga"><span>Cedo</span></span>
+          <span class="mod__giga"><span>Noite</span></span>
+        </div>
+      </div>
+
+      <!-- a peça pousa aqui e troca de forma a cada passo (uma forma por passo, na ordem) -->
+      <span class="vaga vaga--mod" data-vaga="modalidades" data-formas="halter cronometro kettlebell" data-preso></span>
+
+      <div class="mod__baixo">
+        <div class="mod__textos">
+          <article class="mod__passo is-ativo">
+            <h3>Musculação</h3>
+            <p>Peso livre, máquinas e o seu treino, sem complicação. Um salão para ficar mais forte no seu ritmo, com um plano só.</p>
+          </article>
+          <article class="mod__passo">
+            <h3>Antes do trabalho</h3>
+            <p>A academia abre às 5h da manhã e fica aberta até as 11h. Dá tempo de treinar e chegar no trabalho no horário.</p>
+          </article>
+          <article class="mod__passo">
+            <h3>Depois do expediente</h3>
+            <p>À tarde, a academia reabre às 13h e fica aberta até as 22h. Saiu do trabalho, ainda dá para treinar.</p>
+          </article>
+        </div>
+        <div class="mod__listas">
+          <ul class="mod__lista is-ativo">
+            <li style="--i:0">Peso livre</li>
+            <li style="--i:1">Máquinas</li>
+            <li style="--i:2">Halteres e anilhas</li>
+            <li style="--i:3">Treino no seu ritmo</li>
+            <li style="--i:4">R$ 60 por mês</li>
+          </ul>
+          <ul class="mod__lista">
+            <li style="--i:0">Abre às 5h</li>
+            <li style="--i:1">Aberta até as 11h</li>
+            <li style="--i:2">Seis horas de salão</li>
+            <li style="--i:3">Treino antes do trabalho</li>
+            <li style="--i:4">O mesmo plano</li>
+          </ul>
+          <ul class="mod__lista">
+            <li style="--i:0">Reabre às 13h</li>
+            <li style="--i:1">Aberta até as 22h</li>
+            <li style="--i:2">Nove horas de salão</li>
+            <li style="--i:3">Treino depois do trabalho</li>
+            <li style="--i:4">O mesmo plano</li>
+          </ul>
+        </div>
+        <div class="mod__nav">
+          <button class="mod__ir" type="button" data-ir="-1" aria-label="Passo anterior" disabled>
+            <svg class="seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H3M7 3.5 2.5 8 7 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Anterior</span>
+          </button>
+          <button class="mod__ir" type="button" data-ir="1" aria-label="Próximo passo">
+            <span>Próxima</span><svg class="seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
